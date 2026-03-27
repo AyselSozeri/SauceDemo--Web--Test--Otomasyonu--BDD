@@ -1,0 +1,64 @@
+{
+  "baseUrl": "https://www.saucedemo.com/",
+
+  "timeouts": {
+    "implicitSec": 0,
+    "explicitSec": 10
+  },
+
+  "testData": [
+    {
+      "key": "UserName",
+      "webType": "id",
+      "webValue": "user-name"
+    },
+    {
+      "key": "passwordInput",
+      "webType": "id",
+      "webValue": "password"
+    },
+    {
+      "key": "loginButton",
+      "webType": "id",
+      "webValue": "login-button"
+    },
+
+    {
+      "key": "cantaEkleButton",
+      "webType": "id",
+      "webValue": "add-to-cart-sauce-labs-backpack"
+    },
+
+    {
+      "key": "sepet",
+      "webType": "xpath",
+      "webValue": "//a[@data-test='shopping-cart-link']"
+    },
+
+    {
+      "key": "sepetBadge1",
+      "webType": "xpath",
+      "webValue": "//span[@class='shopping_cart_badge' and text()='1']"
+    },
+
+    {
+      "key": "devamAlisveris",
+      "webType": "id",
+      "webValue": "continue-shopping"
+    },
+
+    {
+      "key": "filtrele",
+      "webType": "xpath",
+      "webValue": "//select[@data-test='product-sort-container']"
+    },
+
+    {
+      "key": "sekme",
+      "webType": "id",
+      "webValue": "react-burger-menu-btn"
+    }
+
+
+  ]
+}
